@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: admin-web
+  namespace: admin-web-lab
+spec:
+  type: ClusterIP
+  selector:
+    app: admin-web
+  ports:
+    - name: http
+      port: 80
+      targetPort: http
