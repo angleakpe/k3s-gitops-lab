@@ -13,6 +13,8 @@ spec:
       labels:
         app: admin-web
     spec:
+      imagePullSecrets:
+        - name: ghrc-pull-secret
       containers:
         - name: web
           image: ghcr.io/angleakpe/admin-web-lab:6a0798c3a18b8a92995d74737aa7cdd8c66a0299
